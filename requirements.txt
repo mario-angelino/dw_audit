@@ -1,0 +1,10 @@
+# Dependências principais do projeto DW_AUDIT
+
+# Web app e dashboards
+streamlit==1.38.0
+
+# Manipulação de dados
+pandas==2.2.2
+
+# Conexão com Supabase
+supabase==2.4.0
